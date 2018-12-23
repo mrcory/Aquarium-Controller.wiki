@@ -2,27 +2,27 @@ Welcome!
 
 This will be the home for my LED aquarium controller. This is a personal project for my own aquarium, so I am using this all myself.
 
-Supported hardware:
+# Supported hardware:
  
-  Screens: 
+## Screens: 
 
-           SSD1306 powered OLED (128x64)
+### SSD1306 powered OLED (128x64)
 
-           ST7735S powered TFT  (128x160)
+### ST7735S powered TFT  (128x160)
 
-           Other Adafruit GFX compatible. (Not coded)
+### Other Adafruit GFX compatible. (Not coded)
 
-  Time Keeping: 
+## Time Keeping: 
 
-                DS3231
+### DS3231
 
-                DS1307
+### DS1307
 
-                GPS RTC (tinygps++)
+### GPS RTC (tinygps++)
  
-  Connectivity: 
+## Connectivity: 
 
-                [ESP8266](https://github.com/mrcory/Aquarium-Controller/wiki/ESP8266)
+### [ESP8266](https://github.com/mrcory/Aquarium-Controller/wiki/ESP8266)
 
      
     
