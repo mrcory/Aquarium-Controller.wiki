@@ -3,6 +3,7 @@ Welcome!
 This will be the home for my LED aquarium controller. This is a personal project for my own aquarium, so I am using this all myself.
 
 Supported hardware:
+ 
   Screens: 
 
            SSD1306 powered OLED (128x64)
