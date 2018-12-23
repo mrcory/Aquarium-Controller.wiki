@@ -22,7 +22,7 @@ Supported hardware:
  
   Connectivity: 
 
-                ESP8266
+                [ESP8266](https://github.com/mrcory/Aquarium-Controller/wiki/ESP8266)
 
      
     
