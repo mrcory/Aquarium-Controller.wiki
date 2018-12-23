@@ -18,7 +18,7 @@ This will be the home for my LED aquarium controller. This is a personal project
 
 ### DS1307
 
-### GPS RTC (tinygps++)
+### [GPS RTC (tinygps++)](https://github.com/mrcory/Aquarium-Controller/wiki/GPS-RTC-(tinygps--))
  
 ## Connectivity: 
 
