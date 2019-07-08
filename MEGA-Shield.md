@@ -1,4 +1,5 @@
 ![Shield V1 (Rev 1b](https://github.com/mrcory/Aquarium-Controller/blob/Dev/Resources/Hardware/Board.jpg?raw=true)
+[Fin the Gerber files here.](https://github.com/mrcory/Aquarium-Controller/tree/Dev/Resources/Hardware/Shield)
 
 This is the first version (currently only) of my MEGA shield for this project.
 
