@@ -19,6 +19,8 @@ This project uses Blynk for remote control. To aid in configuring Blynk, this do
 #### V14 - Manual LED Brightness (0-255)
 #### V40 - DST Set               (0-1)
 #### V20 - Water Change Trigger  (1)
+     Trigger water change and fill.
 #### V32 - Fill Time
 #### V32 - Drain Time
 #### V36 - Manual Water Stage    (0-2)
+     0:OFF 1:DRAIN 2:FILL
