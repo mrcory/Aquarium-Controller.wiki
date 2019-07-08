@@ -2,13 +2,16 @@ Welcome!
 
 This will be the home for my LED aquarium controller. This is a personal project for my own aquarium, so I am using this all myself.
 
-# Supported hardware:
 
-## [MEGA Shield](https://github.com/mrcory/Aquarium-Controller/wiki/MEGA-Shield)
 
 ## Control
 
 ### [Blynk Documentation ](https://github.com/mrcory/Aquarium-Controller/wiki/Blynk)
+***
+
+
+# Supported hardware:
+### [MEGA Shield](https://github.com/mrcory/Aquarium-Controller/wiki/MEGA-Shield)
  
 ## Screens: 
 
